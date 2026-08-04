@@ -56,5 +56,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Outbreak-Status-Tracker-macOS
-          path: artifact/Outbreak Status Tracker.app
+          path: artifact/*
           if-no-files-found: error
