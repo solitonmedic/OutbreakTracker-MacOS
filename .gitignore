@@ -1,0 +1,8 @@
+macos/iconset.*
+.DS_Store
+
+macos/pine-source/
+macos/build-arm64/
+macos/build-x86_64/
+macos/terminal-build-arm64/
+macos/luaoutbreaktracker-universal.so
