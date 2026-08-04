@@ -1,5 +1,8 @@
 # Outbreak Status Tracker (MacOS port)
 
+<img width="412" height="880" alt="Screenshot 2026-08-03 at 10 09 08 PM" src="https://github.com/user-attachments/assets/22bce7a2-377c-4c73-8beb-60878e719c52" />
+
+
 Outbreak Status Tracker ported for macOS built for Apple Silicon and Intel machines.
 
 ## Requirements
