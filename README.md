@@ -23,6 +23,18 @@ PINE is the connection that lets the tracker read information from the game. Lea
 4. Confirm that PINE is enabled and listening on port `28011`. Check through Preferences -> Advanced -> PINE Settings.
 5. Open the tracker app.
 
+### If macOS blocks the app
+
+Because this community build is not signed and notarized by Apple, macOS may show a warning the first time you open it. The usual solution is to Control-click the app in Finder, choose **Open**, and then choose **Open** again.
+
+If macOS still refuses to open it, you can remove the quarantine flag in Terminal. Only do this for a copy of the tracker you trust:
+
+```sh
+xattr -dr com.apple.quarantine "$HOME/Downloads/Outbreak Status Tracker.app"
+```
+
+Afterward, open the app normally. If you moved it somewhere else, replace the path in the command with the app's actual location.
+
 ## Building the app yourself
 
 This is mainly for testing or for people who want to build the latest version from the source code.
