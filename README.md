@@ -20,7 +20,7 @@ PINE is the connection that lets the tracker read information from the game. Lea
 1. Download the **Outbreak Status Tracker** app from the project’s build page.
 2. Move `Outbreak Status Tracker.app` to your Applications folder.
 3. Start PCSX2 and open the Japanese game.
-4. Confirm that PINE is enabled and listening on port `28011`. Check through Preferences -> Advanced -> PINE Settings.
+4. Confirm that PINE is enabled and listening on port `28011`. Check through `Preferences -> Advanced -> PINE Settings`. Enable the menu tab through `Tools -> Show Advanced Settings` if its not there.
 5. Open the tracker app.
 
 ### If macOS blocks the app
